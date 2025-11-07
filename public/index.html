@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Campus Placement & Internship App</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--accent:#1a73e8;--muted:#6b6b6b}
+    body{font-family:Roboto,system-ui,Arial;margin:0;background:#f6f8fb;color:#202124}
+    .container{max-width:900px;margin:36px auto;padding:24px;background:white;border-radius:12px;box-shadow:0 6px 18px rgba(32,33,36,0.08)}
+    header{display:flex;align-items:center;gap:16px}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#66a0ff);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px}
+    h1{margin:0;font-size:20px}
+    p.lead{color:var(--muted);margin-top:6px}
+    nav{margin-top:12px;display:flex;gap:8px}
+    a.button{background:var(--accent);color:white;padding:8px 12px;border-radius:8px;text-decoration:none}
+    a.ghost{background:transparent;border:1px solid #e6e9ee;padding:8px 12px;border-radius:8px;color:var(--muted);text-decoration:none}
+    .empty{color:var(--muted);padding:20px;text-align:center}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">CP</div>
+      <div>
+        <h1>Campus Placement & Internship App</h1>
+        <p class="lead">Add and manage placement / internship records easily.</p>
+        <nav>
+          <a class="button" href="/register.html">Register</a>
+          <a class="ghost" href="/login.html">Login</a>
+          <a class="ghost" href="/dashboard.html">Dashboard</a>
+        </nav>
+      </div>
+    </header>
+
+    <main style="margin-top:20px">
+      <p class="empty">Use the navigation to register or login. Records list and add are available after login for protected features, but public record add/fetch still work.</p>
+    </main>
+
+    <footer style="margin-top:18px;color:var(--muted);font-size:13px;text-align:center">Made with ❤ — Connects to MongoDB Atlas via <code>MONGODB_URI</code></footer>
+  </div>
+</body>
+</html>
